@@ -2,14 +2,16 @@
 
 I sell Pokémon and One Piece cards at shows. I'm not selling an app or a course. This is the stuff I built along the way, shared so you can build your own version.
 
-**Latest episode: [Season 1, Episode 1: QR price labels →](season-1/ep01)**
+**Latest episode: [Season 1, Episode 1: QR price labels →](season-1/ep01)** · [▶ Watch it](https://youtube.com/shorts/9odFF_mIQLQ)
+
+Watch the whole series on YouTube: **[@NealsDealsTCG](https://www.youtube.com/@NealsDealsTCG)**
 
 Every episode of the series has a folder here. A new folder appears when its episode comes out.
 
-| Episode | What it's about | Folder |
-|---|---|---|
-| 1 | QR price labels instead of repricing stickers | [season-1/ep01](season-1/ep01) |
-| 2 | Coming soon | |
+| Episode | What it's about | Files | Video |
+|---|---|---|---|
+| 1 | QR price labels instead of repricing stickers | [season-1/ep01](season-1/ep01) | [▶ Watch](https://youtube.com/shorts/9odFF_mIQLQ) |
+| 2 | Coming soon | | |
 
 ## How to use these
 

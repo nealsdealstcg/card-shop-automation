@@ -1,5 +1,7 @@
 # Episode 1: I cried every time I repriced
 
+**[▶ Watch Episode 1 on YouTube](https://youtube.com/shorts/9odFF_mIQLQ)**
+
 QR labels instead of price stickers. Each QR opens the card's live TCGplayer price, so you never reprice a label.
 
 | File | What it is |
