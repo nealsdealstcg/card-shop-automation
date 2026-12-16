@@ -8,4 +8,10 @@ QR labels instead of price stickers. Each QR opens the card's live TCGplayer pri
 | [how-it-works.md](how-it-works.md) | The idea and the pieces |
 | [zebra-label-setup.md](zebra-label-setup.md) | Printer + 1.25" × 1" label setup |
 
+## What I use
+
+- **[Shiny](https://getshiny.io/)**: I scan cards with it and export the collection as a CSV, which gives the skill each card's TCGplayer ID. Any app or spreadsheet that gives you TCGplayer IDs works too.
+- **Zebra ZD420 label printer** (the Wi-Fi + Bluetooth version), so I can print straight from my phone. Zebra has replaced it with the **[ZD421](https://www.zebra.com/us/en/products/printers/desktop/zd400-series/zd421.html)**. Any thermal label printer that prints a PDF works; setup is in [zebra-label-setup.md](zebra-label-setup.md).
+- **1.25" × 1" direct thermal labels** with a gap between each label.
+
 Not sponsored by or affiliated with Shiny, TCGplayer or Zebra.

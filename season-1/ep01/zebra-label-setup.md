@@ -1,6 +1,6 @@
 # Thermal printer setup for 1.25" x 1" labels
 
-These notes are for a Zebra desktop printer (I use a ZD-series one I already owned), but any thermal label printer that can print a PDF works.
+These notes are for a Zebra desktop printer (I use a ZD420 with Wi-Fi and Bluetooth; the current model is the ZD421), but any thermal label printer that can print a PDF works.
 
 ## Labels
 - **Size:** 1.25" wide x 1" tall (32 x 25 mm). Small enough to stick on a top loader or penny sleeve without covering the card.
