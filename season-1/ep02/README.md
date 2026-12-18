@@ -1,6 +1,6 @@
 # Episode 2: What am I actually making?
 
-**▶ Video coming soon**
+**[▶ Watch Episode 2 on YouTube](https://youtube.com/shorts/SU11cj_p8wg?si=bWOdqjJ37JqLxVmX)**
 
 A Google Sheet and two Claude skills that tell you what each card cost you and what you actually made when you sold it. No app, no subscription.
 

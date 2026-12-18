@@ -2,7 +2,7 @@
 
 I sell Pokémon and One Piece cards at shows. I'm not selling an app or a course. This is the stuff I built along the way, shared so you can build your own version.
 
-**Latest episode: [Season 1, Episode 2: what am I actually making? →](season-1/ep02)** · ▶ Video coming soon
+**Latest episode: [Season 1, Episode 2: what am I actually making? →](season-1/ep02)** · [▶ Watch it](https://youtube.com/shorts/SU11cj_p8wg?si=bWOdqjJ37JqLxVmX)
 
 Watch the whole series on YouTube: **[@NealsDealsTCG](https://www.youtube.com/@NealsDealsTCG)**
 
@@ -11,7 +11,7 @@ Every episode of the series has a folder here. A new folder appears when its epi
 | Episode | What it's about | Files | Video |
 |---|---|---|---|
 | 1 | QR price labels instead of repricing stickers | [season-1/ep01](season-1/ep01) | [▶ Watch](https://youtube.com/shorts/9odFF_mIQLQ) |
-| 2 | Cost per card and real profit, with a Google Sheet and two Claude skills | [season-1/ep02](season-1/ep02) | Coming soon |
+| 2 | Cost per card and real profit, with a Google Sheet and two Claude skills | [season-1/ep02](season-1/ep02) | [▶ Watch](https://youtube.com/shorts/SU11cj_p8wg?si=bWOdqjJ37JqLxVmX) |
 | 3 | Coming soon | | |
 
 ## How to use these
