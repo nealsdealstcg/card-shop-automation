@@ -6,7 +6,7 @@ A Google Sheet and two Claude skills that tell you what each card cost you and w
 
 | File | What it is |
 |---|---|
-| [inventory-sheet-template.xlsx](inventory-sheet-template.xlsx) | Blank sheet with three tabs: Inventory, Sales, Lots. Import it into Google Sheets |
+| [inventory-sheet-template.xlsx](inventory-sheet-template.xlsx) | Blank sheet with Inventory, Sales, Lots and Summary tabs (plus a Read me). Import it into Google Sheets |
 | [cost-basis-skill/](cost-basis-skill) | Claude skill: you paid $X for a lot, and it works out each card's cost and logs the cards in the sheet |
 | [photo-sale-skill/](photo-sale-skill) | Claude skill: send a photo and what you sold it for, and it marks the card sold and shows the profit |
 | [how-it-works.md](how-it-works.md) | The idea, the math, and the limits |
