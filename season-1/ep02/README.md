@@ -1,5 +1,12 @@
 # Episode 2: What am I actually making?
 
+**Follow along:**
+<p>
+  <a href="https://www.youtube.com/@NealsDealsTCG"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="20" height="20" alt="YouTube"></a> <a href="https://www.youtube.com/@NealsDealsTCG">@NealsDealsTCG</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/nealsdealstcg/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="20" height="20" alt="Instagram"></a> <a href="https://www.instagram.com/nealsdealstcg/">@nealsdealstcg</a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@nealsdealstcg"><img src="https://cdn.simpleicons.org/tiktok/000000/ffffff" width="20" height="20" alt="TikTok"></a> <a href="https://www.tiktok.com/@nealsdealstcg">@nealsdealstcg</a>
+</p>
+
 **[▶ Watch Episode 2 on YouTube](https://youtube.com/shorts/SU11cj_p8wg?si=bWOdqjJ37JqLxVmX)**
 
 A Google Sheet and two Claude skills that tell you what each card cost you and what you actually made when you sold it. No app, no subscription.

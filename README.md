@@ -1,10 +1,15 @@
 # Automating my card business: the free files
 
+**Follow along:**
+<p>
+  <a href="https://www.youtube.com/@NealsDealsTCG"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="20" height="20" alt="YouTube"></a> <a href="https://www.youtube.com/@NealsDealsTCG">@NealsDealsTCG</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/nealsdealstcg/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="20" height="20" alt="Instagram"></a> <a href="https://www.instagram.com/nealsdealstcg/">@nealsdealstcg</a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@nealsdealstcg"><img src="https://cdn.simpleicons.org/tiktok/000000/ffffff" width="20" height="20" alt="TikTok"></a> <a href="https://www.tiktok.com/@nealsdealstcg">@nealsdealstcg</a>
+</p>
+
 I sell Pokémon and One Piece cards at shows. I'm not selling an app or a course. This is the stuff I built along the way, shared so you can build your own version.
 
 **Latest episode: [Season 1, Episode 2: what am I actually making? →](season-1/ep02)** · [▶ Watch it](https://youtube.com/shorts/SU11cj_p8wg?si=bWOdqjJ37JqLxVmX)
-
-Watch the whole series on YouTube: **[@NealsDealsTCG](https://www.youtube.com/@NealsDealsTCG)**
 
 Every episode of the series has a folder here. A new folder appears when its episode comes out.
 

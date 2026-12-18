@@ -1,5 +1,12 @@
 # Episode 1: I cried every time I repriced
 
+**Follow along:**
+<p>
+  <a href="https://www.youtube.com/@NealsDealsTCG"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="20" height="20" alt="YouTube"></a> <a href="https://www.youtube.com/@NealsDealsTCG">@NealsDealsTCG</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/nealsdealstcg/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="20" height="20" alt="Instagram"></a> <a href="https://www.instagram.com/nealsdealstcg/">@nealsdealstcg</a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@nealsdealstcg"><img src="https://cdn.simpleicons.org/tiktok/000000/ffffff" width="20" height="20" alt="TikTok"></a> <a href="https://www.tiktok.com/@nealsdealstcg">@nealsdealstcg</a>
+</p>
+
 **[▶ Watch Episode 1 on YouTube](https://youtube.com/shorts/9odFF_mIQLQ)**
 
 QR labels instead of price stickers. Each QR opens the card's live TCGplayer price, so you never reprice a label.
