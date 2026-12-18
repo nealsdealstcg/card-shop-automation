@@ -25,6 +25,8 @@ The skills read and write your Google Sheet, so Claude needs access to it. Set t
 
 **Optional:** a scanning app that exports a CSV with TCGplayer IDs and market prices (I use [Shiny](https://getshiny.io/), from [Episode 1](../ep01)). Without one, you can type or paste the cards and prices into the chat instead.
 
+**Coming from Episode 1?** Not required. Your Shiny CSV makes adding a lot faster, and the printed name and number on your QR labels help the photo-sale skill match cards. Want QR labels too? Set up [Episode 1](../ep01) first.
+
 ## Try it
 
 - "I paid $70 for this lot. Here's the CSV. Add it to my sheet."
