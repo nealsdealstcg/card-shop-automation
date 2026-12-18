@@ -2,7 +2,7 @@
 
 I sell Pokémon and One Piece cards at shows. I'm not selling an app or a course. This is the stuff I built along the way, shared so you can build your own version.
 
-**Latest episode: [Season 1, Episode 1: QR price labels →](season-1/ep01)** · [▶ Watch it](https://youtube.com/shorts/9odFF_mIQLQ)
+**Latest episode: [Season 1, Episode 2: what am I actually making? →](season-1/ep02)** · ▶ Video coming soon
 
 Watch the whole series on YouTube: **[@NealsDealsTCG](https://www.youtube.com/@NealsDealsTCG)**
 
@@ -11,10 +11,12 @@ Every episode of the series has a folder here. A new folder appears when its epi
 | Episode | What it's about | Files | Video |
 |---|---|---|---|
 | 1 | QR price labels instead of repricing stickers | [season-1/ep01](season-1/ep01) | [▶ Watch](https://youtube.com/shorts/9odFF_mIQLQ) |
-| 2 | Coming soon | | |
+| 2 | Cost per card and real profit, with a Google Sheet and two Claude skills | [season-1/ep02](season-1/ep02) | Coming soon |
+| 3 | Coming soon | | |
 
 ## How to use these
 
+- **Before you start:** each episode's README lists what to set up first (for example, Episode 2 needs the Google Sheets connector turned on in Claude). Do that before adding its skills.
 - **Claude skills** (folders with a `SKILL.md`): add the folder to Claude as a skill (Settings → Capabilities → Skills, or drop it in `~/.claude/skills/` for Claude Code). Then just ask, for example "make labels for my newest Shiny collection."
 - **Blueprints** (`*-blueprint.md`, `*-flow.md`): plain-English designs. Hand one to Claude or any developer and say "build this for my shop."
 - **Diagrams** (`*.png`): how the pieces connect.
